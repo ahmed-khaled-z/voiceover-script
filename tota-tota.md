@@ -1,0 +1,9 @@
+# Tota Tota — facts for scripts
+
+- **What it is:** a website where parents create a personalised children's storybook with their own child as the hero. Parent picks a story, uploads the child's photo, the child appears inside the illustrations, and the printed book is delivered home.
+- **Name / domain:** توتا توتا — `tota-tota.com`, spoken `توتا توتا دوت كوم`.
+- **Ages:** stories are for 3–8 (the audience default of 3–10 is for parents).
+- **Current books** (real covers exist for all): يوسف في وادي الديناصورات، يحيى وأسرار الفضاء السحري، فريدة ورحلتها إلى العدالة، زين بطل مضمار السباق، معادلة البطل: قصة نوح، آسيا الأميرة المفقودة في أتلانتس، رقية وفرشاة الأحلام. Check the live list through the admin MCP (`books_list`) before naming one; titles change.
+- **Price:** do not state one unless the user gives it; the catalogue has compare-at prices that may not be a live offer.
+- **Brand look for visual notes:** violet `#685bc6`, magenta `#e705a3`, gold accents, cream background; flat playful doodles (stars, squiggles, confetti) like the print flyer. Real product imagery only (covers, logo, site "how it works" images); no AI-generated scenes.
+- **Video pipeline:** the finished video is built in `~/projects/iamahero-promo` (Remotion, composition `TotaAd` in `src/ad/`), timed to the audio via whisper word timestamps.
