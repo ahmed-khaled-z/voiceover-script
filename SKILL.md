@@ -47,4 +47,4 @@ Exactly three sections, each in its own fenced block so it copies clean:
 
 **C) VISUAL NOTES**: same numbering, one line per script line: what is on screen at that moment, naming real assets where they exist (book covers, logo, site images from `tota-tota.md`) and flagging the exact word a key visual should land on. No captions or subtitles: on-screen text is limited to the CTA, the domain, and step numbers.
 
-Done when: the word count fits the length budget, every line has a tag and a visual note, and the assumptions line is present. Then offer: "ابعتلي الصوت لما يجهز وأعمل عليه الموشن جرافيك."
+Done when: the word count fits the length budget, every line has a tag and a visual note, and the assumptions line is present. Then offer: "ابعتلي الصوت لما يجهز وأعمل عليه الموشن جرافيك." The audio goes to the `motion-graphics-video` skill.

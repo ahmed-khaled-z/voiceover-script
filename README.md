@@ -1,6 +1,6 @@
 # voiceover-script
 
-A Claude Code skill that turns a one-line idea into a ready-to-record **Egyptian Arabic voiceover script** for an AI text-to-speech tool, plus the visual notes needed to build a motion-graphics video on top of the audio.
+A Claude Code skill (step 1 of the idea → video pipeline, with [`motion-graphics-video`](https://github.com/ahmed-khaled-z/motion-graphics-video) as step 2) that turns a one-line idea into a ready-to-record **Egyptian Arabic voiceover script** for an AI text-to-speech tool, plus the visual notes needed to build a motion-graphics video on top of the audio.
 
 Built for **Tota Tota** (personalised children's storybooks, `tota-tota.com`), but the brief and structure work for any product; only [`tota-tota.md`](tota-tota.md) is brand-specific.
 
@@ -48,7 +48,7 @@ Anything the idea leaves out takes a default, listed in one line at the end of t
 
 1. Run the skill with the idea and review the script.
 2. Paste **A** as the voice description and **B** as the text into the TTS tool (built and tested with Google Gemini Flash TTS, which reads inline style tags).
-3. Send the audio file back to Claude to build the motion-graphics video from the visual notes.
+3. Send the audio file back to Claude: the companion skill [`motion-graphics-video`](https://github.com/ahmed-khaled-z/motion-graphics-video) builds a 1080×1920 video synced word for word to it, using the visual notes as the storyboard.
 
 ## Files
 
