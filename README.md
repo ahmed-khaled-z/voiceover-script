@@ -47,7 +47,10 @@ Anything the idea leaves out takes a default, listed in one line at the end of t
 ## Workflow
 
 1. Run the skill with the idea and review the script.
-2. Paste **A** as the voice description and **B** as the text into the TTS tool (built and tested with Google Gemini Flash TTS, which reads inline style tags).
+2. Paste **A** as the voice description and **B** as the text into a TTS tool. The skill ends its output with these options:
+   - **Google AI Studio** (`aistudio.google.com/generate-speech`, free, tested): A in *Style instructions*, B in the text box, pick a voice, download the `.wav`.
+   - **ElevenLabs** (Eleven v3 reads the `[tags]` inline): paste B, choose a library voice that matches A.
+   - **OpenAI TTS** (`openai.fm`): A as the instructions, B with the `[tags]` removed.
 3. Send the audio file back to Claude: the companion skill [`motion-graphics-video`](https://github.com/ahmed-khaled-z/motion-graphics-video) builds a 1080×1920 video synced word for word to it, using the visual notes as the storyboard.
 
 ## Files

@@ -47,4 +47,18 @@ Exactly three sections, each in its own fenced block so it copies clean:
 
 **C) VISUAL NOTES**: same numbering, one line per script line: what is on screen at that moment, naming real assets where they exist (book covers, logo, site images from `tota-tota.md`) and flagging the exact word a key visual should land on. No captions or subtitles: on-screen text is limited to the CTA, the domain, and step numbers.
 
-Done when: the word count fits the length budget, every line has a tag and a visual note, and the assumptions line is present. Then offer: "ابعتلي الصوت لما يجهز وأعمل عليه الموشن جرافيك." The audio goes to the `motion-graphics-video` skill.
+Done when: the word count fits the length budget, every line has a tag and a visual note, and the assumptions line is present.
+
+## 4. Record it
+
+After the three blocks, tell the user where to generate the voice (in Arabic, short). Default to Gemini; mention the others only as alternatives.
+
+| Tool | Cost | How the blocks go in |
+|---|---|---|
+| **Google AI Studio** (Gemini TTS), `https://aistudio.google.com/generate-speech`. Tested default | Free with a Google account | Single-speaker mode. **A** in *Style instructions*, **B** in the text box (tags stay inline). Pick a voice (male: Charon, Puck, Fenrir; female: Kore, Aoede, Leda), Run, download the `.wav` |
+| **ElevenLabs**, `https://elevenlabs.io` | Free tier with monthly credits, paid plans | Eleven v3 model reads `[excited]`-style tags inline: paste **B**. No style field: pick a voice from the library that matches **A** |
+| **OpenAI TTS** playground, `https://www.openai.fm` | Free demo; API is paid | **A** in *Vibe / instructions*, **B** in the text with the `[tags]` removed (it reads them aloud) |
+
+Tips to give with it: generate the whole script in one take so the voice stays the same; if one line sounds wrong, regenerate the full take rather than stitching; keep the file as `.wav`.
+
+Then offer: "ابعتلي الصوت لما يجهز وأعمل عليه الموشن جرافيك." The audio goes to the `motion-graphics-video` skill.
