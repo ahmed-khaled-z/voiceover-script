@@ -1,6 +1,6 @@
 ---
 name: voiceover-script
-description: Write a ready-to-record Egyptian Arabic voiceover script (voice description + tagged lines + visual notes) for a TTS tool, from an idea. Use when the user asks for a script, voiceover, promo/ad, or explainer video script (اسكربت، إعلان، فويس أوفر).
+description: Write a ready-to-record Egyptian Arabic voiceover script (voice description + tagged lines + visual notes) for a TTS tool, from an idea, in the video style the user picks (hero-ad or kinetic). Use when the user asks for a script, voiceover, promo/ad, or explainer video script (اسكربت، إعلان، فويس أوفر).
 ---
 
 # Voiceover script
@@ -14,9 +14,10 @@ Pull these from the idea; take the default for anything missing and list every a
 | Field | Default |
 |---|---|
 | Type | **promo** (ad that sells) — or **explainer** if the idea is "how X works" / teaching |
+| Video style | **hero-ad** (illustrated scenes) — or **kinetic** (big headline words + real photo cut-outs) when the user names it or asks for a short punchy/typography ad. Styles are listed in `motion-graphics-video`'s `SKILL.md` |
 | Product | Tota Tota — read [`tota-tota.md`](tota-tota.md) for facts, URL, and claims |
 | Audience | Egyptian parents of kids 3–10, mostly moms, scrolling Instagram/TikTok/Facebook |
-| Length | 30–45 s |
+| Length | 30–45 s (`kinetic`: 15–25 s) |
 | CTA | order from the site, domain spoken |
 | Offer | none — never invent a discount or price |
 
@@ -27,6 +28,7 @@ Pull these from the idea; take the default for anything missing and list every a
 Voice: casual Masri, warm, a real parent talking to a friend. Never Modern Standard Arabic and never an announcer reading. Short sentences, one breath or one idea per line, no tongue-twisters.
 
 **Promo** arc: hook (first 3 s, emotional question or scroll-stopping moment) → the idea → how it works in ≤3 steps → emotional payoff (the child's reaction, a keepsake) → short CTA with the domain.
+**Kinetic** (style) arc, 15–25 s: hook line that works as a headline on its own → the photo-becomes-hero moment → the real book → one payoff exclamation → CTA with the domain. Every line carries one short phrase (2–5 words) that will be on screen; write that phrase so it reads well without the rest of the line. 5–7 lines, ~2–3 s each.
 **Explainer** arc: hook (the problem or question) → the answer in plain steps, one step per line → why it matters → soft CTA.
 
 TTS-proofing:
@@ -37,7 +39,7 @@ TTS-proofing:
 
 ## 3. Output
 
-[`examples/tota-tota-promo.md`](examples/tota-tota-promo.md) is a recorded, approved script: match its register, line length and tag variety.
+[`examples/tota-tota-promo.md`](examples/tota-tota-promo.md) is a recorded, approved `hero-ad` script: match its register, line length and tag variety. For `kinetic`, also follow [`examples/tota-tota-kinetic.md`](examples/tota-tota-kinetic.md) for line length and the headline notes.
 
 Exactly three sections, each in its own fenced block so it copies clean:
 
@@ -45,9 +47,11 @@ Exactly three sections, each in its own fenced block so it copies clean:
 
 **B) SCRIPT**: numbered lines, each `[style tag] سطر بالمصري`. Tags in English, text in Arabic. Nothing else in this block: no visual notes, no headings, since the whole block goes into the TTS.
 
-**C) VISUAL NOTES**: same numbering, one line per script line: what is on screen at that moment, naming real assets where they exist (book covers, logo, site images from `tota-tota.md`) and flagging the exact word a key visual should land on. No captions or subtitles: on-screen text is limited to the CTA, the domain, and step numbers.
+**C) VISUAL NOTES**: same numbering, one line per script line: what is on screen at that moment, naming real assets where they exist (book covers, logo, site images from `tota-tota.md`) and flagging the exact word a key visual should land on. First line of the block: `Style: hero-ad` or `Style: kinetic`, so the video step knows which kit to use.
+- **hero-ad:** no captions or subtitles: on-screen text is limited to the CTA, the domain, and step numbers.
+- **kinetic:** each note starts with the headline in guillemets and the word to accent, then the cut-outs and doodles: `«بطل الحكاية.» accent بطل; two kids cut out from below on "الحكاية"; star + heart`. Headlines are the key phrase of the line, never the whole line. Example: [`examples/tota-tota-kinetic.md`](examples/tota-tota-kinetic.md).
 
-Done when: the word count fits the length budget, every line has a tag and a visual note, and the assumptions line is present.
+Done when: the word count fits the length budget, every line has a tag and a visual note, the style line is present (and for `kinetic`, every note has a headline of 5 words or fewer), and the assumptions line is present.
 
 ## 4. Record it
 

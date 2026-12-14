@@ -16,6 +16,17 @@ Three blocks, each ready to copy:
 
 A full real example (recorded, and made into a video) is in [`examples/tota-tota-promo.md`](examples/tota-tota-promo.md).
 
+## Video styles
+
+The script is written for the style the video will use (the video skill keeps a kit per style):
+
+| Style | Script shape |
+|---|---|
+| `hero-ad` (default) | 30–45 s story; visual notes describe illustrated scenes; no on-screen words beyond CTA, domain, step numbers |
+| `kinetic` | 15–25 s, 5–7 punchy lines; each visual note gives the on-screen headline («…», 5 words max) and the photo cut-outs. Example: [`examples/tota-tota-kinetic.md`](examples/tota-tota-kinetic.md) |
+
+Name it in the idea (`/voiceover-script إعلان كينيتك 20 ثانية عن كتاب يوسف`), or the default is used.
+
 ## Install
 
 ```bash
@@ -59,7 +70,8 @@ Anything the idea leaves out takes a default, listed in one line at the end of t
 |---|---|
 | `SKILL.md` | The instructions Claude follows: brief, writing rules, output format |
 | `tota-tota.md` | Brand facts: product, domain pronunciation, book titles, colours, video pipeline |
-| `examples/tota-tota-promo.md` | Approved reference script with timing |
+| `examples/tota-tota-promo.md` | Approved `hero-ad` reference script with timing |
+| `examples/tota-tota-kinetic.md` | `kinetic` reference script (not yet recorded) |
 
 ## Adapting to another brand
 
